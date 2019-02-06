@@ -1,3 +1,14 @@
+1. Arduino Mego +cable
+1. IR sensor
+1. 60 or 30 RPM DC motor
+1. 2 Channel relay
+1.  Servo motor
+1. Stepper motor
+1. Stepper motor driver
+
+
+
+
 # Arduino Mego
 The MEGA 2560 is designed for more complex projects. With 54 digital I/O pins, 16 analog inputs and a larger space for your sketch it is the recommended board for 3D printers and robotics projects.
 
